@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 1st Anniversary ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:linear-gradient(-45deg,#0f0019,#210028,#3b0038,#ff006e);
+
+background-size:400% 400%;
+
+animation:bg 12s ease infinite;
+
+overflow-x:hidden;
+
+color:white;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+/* Loader */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100vh;
+
+background:#000;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:999999;
+
+}
+
+.loaderHeart{
+
+font-size:80px;
+
+animation:beat 1s infinite;
+
+}
+
+@keyframes beat{
+
+0%{transform:scale(1);}
+
+50%{transform:scale(1.3);}
+
+100%{transform:scale(1);}
+
+}
+
+#loader h2{
+
+margin-top:20px;
+
+letter-spacing:4px;
+
+color:#ff5da8;
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+.card{
+
+width:92%;
+
+max-width:750px;
+
+padding:40px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 30px rgba(255,0,120,.4);
+
+border:1px solid rgba(255,255,255,.2);
+
+}
+
+.card h3{
+
+font-size:25px;
+
+color:#ffd6ea;
+
+}
+
+.card h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:70px;
+
+margin:20px 0;
+
+color:#ff6bb5;
+
+text-shadow:0 0 20px hotpink;
+
+}
+
+#typing{
+
+font-size:22px;
+
+min-height:70px;
+
+line-height:40px;
+
+}
+
+button{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:50px;
+
+background:#ff0077;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:0 0 20px hotpink;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+background:#ff3399;
+
+}
+
+section{
+
+padding:90px 20px;
+
+}
+
+.title{
+
+font-size:45px;
+
+text-align:center;
+
+margin-bottom:50px;
+
+font-family:'Great Vibes',cursive;
+
+color:#ff8cc8;
+
+}
+
+.slider{
+
+display:flex;
+
+gap:20px;
+
+overflow-x:auto;
+
+scroll-snap-type:x mandatory;
+
+padding-bottom:20px;
+
+}
+
+.slider img{
+
+width:320px;
+
+height:450px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+scroll-snap-align:center;
+
+transition:.5s;
+
+box-shadow:0 0 20px hotpink;
+
+}
+
+.slider img:hover{
+
+transform:scale(1.05);
+
+}
+
+.letter{
+
+max-width:850px;
+
+margin:auto;
+
+padding:35px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 25px rgba(255,105,180,.4);
+
+}
+
+.letter h2{
+
+font-size:45px;
+
+font-family:'Great Vibes',cursive;
+
+margin-bottom:25px;
+
+text-align:center;
+
+color:#ff9cd6;
+
+}
+
+.letter p{
+
+font-size:20px;
+
+line-height:40px;
+
+text-align:center;
+
+}
+
+.music{
+
+text-align:center;
+
+}
+
+.music audio{
+
+width:90%;
+
+max-width:450px;
+
+margin-top:25px;
+
+}
+
+.final{
+
+text-align:center;
+
+padding:120px 20px;
+
+}
+
+.final h1{
+
+font-size:50px;
+
+color:#ff9cd6;
+
+margin-bottom:20px;
+
+}
+
+.final h2{
+
+font-size:30px;
+
+}
+
+#hearts{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-40px;
+
+animation:float linear infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.card h1{
+
+font-size:50px;
+
+}
+
+#typing{
+
+font-size:18px;
+
+}
+
+.slider img{
+
+width:260px;
+
+height:360px;
+
+}
+
+.title{
+
+font-size:35px;
+
+}
+
+.letter p{
+
+font-size:17px;
+
+line-height:32px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="loader">
+
+<div class="loaderHeart">❤️</div>
+
+<h2>Loading Love...</h2>
+
+</div>
+
+<div id="hearts"></div>
+
+<section class="hero">
+
+<div class="card">
+
+<h3>Happy 1st Anniversary</h3>
+
+<h1>My Jaan ❤️</h1>
+
+<p id="typing"></p>
+
+<button id="openLetter">
+
+Open My Heart ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Our Beautiful Memories ❤️</h1>
+
+<div class="slider">
+
+<img src="C:\Users\DEEPAK KUMAR\Desktop\New folder\images\img1.jpeg">
+
+<img src="C:\Users\DEEPAK KUMAR\Desktop\New folder\images\img2.jpeg">
+
+<img src="C:\Users\DEEPAK KUMAR\Desktop\New folder\images\img3.jpeg">
+
+<img src="C:\Users\DEEPAK KUMAR\Desktop\New folder\images\img4.jpeg">
+
+</div>
+
+</section>
+
+<section class="music">
+
+<h1 class="title">Our Song 🎵</h1>
+
+<audio controls loop>
+
+<source src="C:\Users\DEEPAK KUMAR\Downloads\jitni.mpeg" type="audio/mp3">
+
+</audio>
+
+</section>
+
+<section>
+
+<div class="letter">
+
+<h2>Dear Jaan ❤️</h2>
+
+<p id="loveText">
+From the very first day you entered my life,
+everything started feeling brighter.
+
+Every smile of yours,
+every late-night conversation,
+every little memory,
+and every moment we shared
+has become a beautiful chapter of my life.
+
+You are not just someone I love,
+you are my peace,
+my happiness,
+my biggest blessing,
+and the reason behind my smile.
+
+No matter how many miles separate us,
+my heart will always choose you.
+
+Thank you for accepting me,
+supporting me,
+understanding me,
+and making my life so beautiful.
+
+I don't know what the future holds,
+but I know one thing...
+
+I want every tomorrow
+with you.
+
+Happy First Anniversary,
+My Beautiful Jaan ❤️
+
+I Love You Forever...
+❤️
+</p>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<h1>
+Every Love Story is Beautiful ❤️
+</h1>
+
+<h2>
+But Ours Is My Favourite...
+</h2>
+
+<br>
+
+<button id="surpriseBtn">
+Click Here My Love ❤️
+</button>
+
+</section>
+
+<script>
+
+// Loader
+
+window.onload=function(){
+
+setTimeout(function(){
+
+document.getElementById("loader").style.display="none";
+
+},2500);
+
+}
+
+// Typing Effect
+
+const msg="365 Days ❤️ Countless Memories ❤️ Forever Together ❤️";
+
+let index=0;
+
+function type(){
+
+if(index<msg.length){
+
+document.getElementById("typing").innerHTML+=msg.charAt(index);
+
+index++;
+
+setTimeout(type,70);
+
+}
+
+}
+
+type();
+
+
+// Floating Hearts
+
+const heartContainer=document.getElementById("hearts");
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*30)+"px";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+heartContainer.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},9000);
+
+}
+
+setInterval(createHeart,300);
+
+
+// Gallery Auto Scroll
+
+const slider=document.querySelector(".slider");
+
+let move=0;
+
+setInterval(()=>{
+
+move+=340;
+
+if(move>=slider.scrollWidth-slider.clientWidth){
+
+move=0;
+
+}
+
+slider.scrollTo({
+
+left:move,
+
+behavior:"smooth"
+
+});
+
+},2500);
+// Open Letter Button
+
+document.getElementById("openLetter").onclick=function(){
+
+document.querySelector(".letter").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+
+// Surprise Button
+
+document.getElementById("surpriseBtn").onclick=function(){
+
+confetti();
+
+fireworks();
+
+setTimeout(()=>{
+
+alert("❤️ Happy 1st Anniversary My Jaan ❤️\n\nThank you for making my life so beautiful.\n\nI Love You Forever ❤️");
+
+},1000);
+
+}
+
+
+// ---------------- Confetti ----------------
+
+function confetti(){
+
+for(let i=0;i<180;i++){
+
+let conf=document.createElement("div");
+
+conf.innerHTML="🎉";
+
+conf.style.position="fixed";
+
+conf.style.left=Math.random()*100+"vw";
+
+conf.style.top="-20px";
+
+conf.style.fontSize=(15+Math.random()*20)+"px";
+
+conf.style.transition="4s linear";
+
+conf.style.zIndex="99999";
+
+document.body.appendChild(conf);
+
+setTimeout(()=>{
+
+conf.style.top="110vh";
+
+conf.style.transform="rotate(720deg)";
+
+},100);
+
+setTimeout(()=>{
+
+conf.remove();
+
+},4500);
+
+}
+
+}
+
+
+// ---------------- Fireworks ----------------
+
+function fireworks(){
+
+for(let i=0;i<80;i++){
+
+let star=document.createElement("div");
+
+star.innerHTML="✨";
+
+star.style.position="fixed";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.top=Math.random()*100+"vh";
+
+star.style.fontSize=(20+Math.random()*25)+"px";
+
+star.style.transition="1.5s";
+
+star.style.opacity="1";
+
+star.style.zIndex="99999";
+
+document.body.appendChild(star);
+
+setTimeout(()=>{
+
+star.style.transform="scale(3)";
+
+star.style.opacity="0";
+
+},100);
+
+setTimeout(()=>{
+
+star.remove();
+
+},1800);
+
+}
+
+}
+
+
+// ---------------- Cursor Glow ----------------
+
+document.addEventListener("mousemove",function(e){
+
+let glow=document.createElement("div");
+
+glow.style.position="fixed";
+
+glow.style.left=e.clientX+"px";
+
+glow.style.top=e.clientY+"px";
+
+glow.style.width="12px";
+
+glow.style.height="12px";
+
+glow.style.borderRadius="50%";
+
+glow.style.background="hotpink";
+
+glow.style.boxShadow="0 0 20px hotpink";
+
+glow.style.pointerEvents="none";
+
+glow.style.zIndex="9999";
+
+document.body.appendChild(glow);
+
+setTimeout(()=>{
+
+glow.remove();
+
+},400);
+
+});
+
+
+// ---------------- Heartbeat Title ----------------
+
+const titles=[
+
+"❤️ My Jaan ❤️",
+
+"💖 Happy Anniversary 💖",
+
+"Forever Together ❤️"
+
+];
+
+let t=0;
+
+setInterval(()=>{
+
+document.title=titles[t];
+
+t++;
+
+if(t>=titles.length){
+
+t=0;
+
+}
+
+},2000);
+
+
+// ---------------- End ----------------
+
+console.log("Happy 1st Anniversary ❤️");
+
+</script>
+
+</body>
+
+</html>
